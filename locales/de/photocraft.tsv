@@ -3980,3 +3980,85 @@ smartSvg	Updates wait while another document or an editing dialog is active.	Akt
 	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?	„{name}“ wurde nicht exportiert: die Ersatzdatei wurde nicht gefunden. Übrige Datensätze exportieren?
 @plural	Exported {n} gradient to {file}|Exported {n} gradients to {file}	{n} Verlauf nach {file} exportiert|{n} Verläufe nach {file} exportiert
 @plural	{size} byte on disk|{size} bytes on disk	{size} Byte auf dem Datenträger|{size} Bytes auf dem Datenträger
+	+Bin	+Bin
+	+LOC	+Z.
+	+{added} / −{deleted}	+{added} / −{deleted}
+	+{count}	+{count}
+	<{percent}	<{percent}
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, +{added} / −{deleted} Zeilen (Δ {delta}), +{binAdded} / −{binDeleted} Binärdateien, {first} – {last}
+	Add a mask	Maske hinzufügen
+	adjustment layer	Anpassungsebene
+	artboard	Zeichenbereich
+	Blending Options ({row})	Fülloptionen ({row})
+	Bring All to Front	Alle nach vorne bringen
+	By Layer	Nach Ebene
+	By Object	Nach Objekt
+	clipped	Schnittmaske
+	Collapse effects {layer}	Effekte von {layer} einklappen
+	disabled mask	deaktivierte Maske
+	effect of {layer}	Effekt von {layer}
+	effects	Effekte
+	Expand effects {layer}	Effekte von {layer} ausklappen
+	fill layer	Füllebene
+	Filter attribute	Nach Attribut filtern
+	Filter blend mode	Nach Füllmethode filtern
+	Filter color	Nach Farbe filtern
+	Filter effect	Nach Effekt filtern
+	filter mask targeted	Filtermaske ausgewählt
+	Filter type	Nach Typ filtern
+	frame	Rahmen
+	frame content targeted	Rahmeninhalt ausgewählt
+	frame targeted	Rahmen ausgewählt
+	fully locked	vollständig gesperrt
+	group	Gruppe
+	guide	Hilfslinie
+	hidden	ausgeblendet
+	Hide this layer	Diese Ebene ausblenden
+	image	Bild
+	Included in Lock all	In „Alle sperren“ enthalten
+	Included in Lock image pixels	In „Bildpixel sperren“ enthalten
+	Label Color	Beschriftungsfarbe
+	layer	Ebene
+	layer mask targeted	Ebenenmaske ausgewählt
+	License	Lizenz
+	Licenses	Lizenzen
+	Link {mask} of {layer}	{mask} von {layer} verknüpfen
+	linked	verknüpft
+	Linked Files	Verknüpfte Dateien
+	Lock {row}	{row} sperren
+	locked	gesperrt
+	Locks are not available in this color mode	Sperren sind in diesem Farbmodus nicht verfügbar
+	No layer is selected	Keine Ebene ausgewählt
+	object	Objekt
+	Objects	Objekte
+	Part of	Teil von
+	partly locked	teilweise gesperrt
+	path	Pfad
+	pixel layer	Pixelebene
+	pixels targeted	Pixel ausgewählt
+	Report a Bug…	Fehler melden…
+	Sample thumbnail	Beispielminiatur
+	Search All	Alle durchsuchen
+	Search layers	Ebenen durchsuchen
+	shape layer	Formebene
+	Show this layer	Diese Ebene einblenden
+	Show/Hide all other layers	Alle anderen Ebenen ein-/ausblenden
+	Smart Filter of {layer}	Smart-Filter von {layer}
+	smart object	Smart-Objekt
+	spine	Skelett
+	The Background layer has no blend mode, opacity or fill	Die Hintergrundebene hat keine Füllmethode, Deckkraft oder Fläche
+	This control is unavailable	Dieses Steuerelement ist nicht verfügbar
+	type layer	Textebene
+	Unlink {mask} of {layer}	Verknüpfung von {mask} mit {layer} aufheben
+	Unlock Layer	Ebene entsperren
+	Unlock {row}	{row} entsperren
+	vector mask targeted	Vektormaske ausgewählt
+	video layer	Videoebene
+	Visibility {row}	Sichtbarkeit von {row}
+	{app} Help	{app}-Hilfe
+	{contributors} · {commits}	{contributors} · {commits}
+	ΔLOC	ΔZ.
+	−LOC	−Z.
+	−{count}	−{count}
+@plural	{n} contributor|{n} contributors	{n} Mitwirkender|{n} Mitwirkende
+@plural	{n} PR|{n} PRs	{n} PR|{n} PRs

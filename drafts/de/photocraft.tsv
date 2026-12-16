@@ -1057,3 +1057,85 @@
 	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?
 @plural	Exported {n} gradient to {file}|Exported {n} gradients to {file}
 @plural	{size} byte on disk|{size} bytes on disk
+	+Bin
+	+LOC
+	+{added} / −{deleted}
+	+{count}
+	<{percent}
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}
+	Add a mask
+	adjustment layer
+	artboard
+	Blending Options ({row})
+	Bring All to Front
+	By Layer
+	By Object
+	clipped
+	Collapse effects {layer}
+	disabled mask
+	effect of {layer}
+	effects
+	Expand effects {layer}
+	fill layer
+	Filter attribute
+	Filter blend mode
+	Filter color
+	Filter effect
+	filter mask targeted
+	Filter type
+	frame
+	frame content targeted
+	frame targeted
+	fully locked
+	group
+	guide
+	hidden
+	Hide this layer
+	image
+	Included in Lock all
+	Included in Lock image pixels
+	Label Color
+	layer
+	layer mask targeted
+	License
+	Licenses
+	Link {mask} of {layer}
+	linked
+	Linked Files
+	Lock {row}
+	locked
+	Locks are not available in this color mode
+	No layer is selected
+	object
+	Objects
+	Part of
+	partly locked
+	path
+	pixel layer
+	pixels targeted
+	Report a Bug…
+	Sample thumbnail
+	Search All
+	Search layers
+	shape layer
+	Show this layer
+	Show/Hide all other layers
+	Smart Filter of {layer}
+	smart object
+	spine
+	The Background layer has no blend mode, opacity or fill
+	This control is unavailable
+	type layer
+	Unlink {mask} of {layer}
+	Unlock Layer
+	Unlock {row}
+	vector mask targeted
+	video layer
+	Visibility {row}
+	{app} Help
+	{contributors} · {commits}
+	ΔLOC
+	−LOC
+	−{count}
+@plural	{n} contributor|{n} contributors
+@plural	{n} PR|{n} PRs
